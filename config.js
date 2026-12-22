@@ -10,7 +10,7 @@ window.AI_OFFICE_CONFIG = {
 
   /* Firebase Realtime Database URL (예: https://my-project-default-rtdb.firebaseio.com)
    * 비워 두면 화면 ⚙️ 설정에서 입력한 값(localStorage)을 사용합니다. */
-  FIREBASE_DB_URL: '',
+  FIREBASE_DB_URL: 'https://ai-office-d9f63-default-rtdb.asia-southeast1.firebasedatabase.app',
 
   /* 실시간 동기화 폴링 간격(ms)과 요청 제한 시간(ms) */
   POLL_INTERVAL_MS: 7000,
