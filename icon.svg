@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AI 비서실 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4df"/>
+      <stop offset="1" stop-color="#ffe6c7"/>
+    </linearGradient>
+    <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="150" cy="120" r="18" fill="#fcd34d"/>
+  <circle cx="392" cy="150" r="12" fill="#f9a8d4"/>
+  <circle cx="256" cy="270" r="150" fill="#ffffff" opacity="0.55"/>
+  <!-- Maus (인디고) -->
+  <g>
+    <circle cx="332" cy="312" r="92" fill="url(#mg)"/>
+    <circle cx="304" cy="292" r="11" fill="#ffffff"/>
+    <circle cx="358" cy="292" r="11" fill="#ffffff"/>
+    <path d="M306 334 q26 22 52 0" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- 피클 (초록) -->
+  <g>
+    <circle cx="188" cy="282" r="112" fill="url(#pg)"/>
+    <circle cx="152" cy="258" r="13" fill="#ffffff"/>
+    <circle cx="222" cy="258" r="13" fill="#ffffff"/>
+    <path d="M152 308 q36 30 72 0" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="128" cy="300" r="12" fill="#ffffff" opacity="0.35"/>
+    <circle cx="248" cy="300" r="12" fill="#ffffff" opacity="0.35"/>
+  </g>
+</svg>
